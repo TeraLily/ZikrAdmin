@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_500
+color purple_700
+color teal_200
+color white
+drawable ic_launcher_foreground
+id btnCheckMobile
+id btnLogin
+id btnResetPassword
+id btnUnlock
+id etId
+id etPassword
+id etUsername
+id progressBar
+id tvLoginError
+id tvMessage
+layout activity_dashboard
+layout activity_login
+string app_name
+style Theme.ZikrAdminApp

@@ -1,0 +1,4 @@
+#Sat Aug 01 12:36:58 BDT 2026
+base.0=D\:\\Projects\\ZikrAdmin\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
